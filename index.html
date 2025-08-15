@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ping-Radio Status Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="asset/radio.png">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="title">🔘 Ping-Radio Status Dashboard <span class="pill" id="projectPill">Firebase</span></div>
+      <div class="pill" id="clock">—</div>
+    </div>
+
+    <div class="card">
+      <div class="toolbar">
+        <div class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.5"/></svg>
+          <input id="searchInput" type="search" placeholder="Filter by IP or status…" />
+        </div>
+        <div class="legend">
+          <span class="legend-item"><span class="status-dot up"></span>UP</span>
+          <span class="legend-item"><span class="status-dot down"></span>DOWN</span>
+        </div>
+      </div>
+
+      <div style="overflow:auto">
+        <div id="loading" class="loading">Fetching latest results…</div>
+        <table id="statusTable" aria-describedby="A realtime table of ping statuses from Firebase" class="hidden">
+          <thead>
+            <tr>
+              <th data-key="ip">IP <span class="sort-ind"></span></th>
+              <th data-key="status">Status <span class="sort-ind"></span></th>
+              <th data-key="latency">Latency (ms) <span class="sort-ind"></span></th>
+              <th data-key="timestamp">Timestamp <span class="sort-ind"></span></th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <div class="footer">
+        <div>Listening for changes at <span class="badge" id="dbPathBadge">/ping_results</span></div>
+        <div><span class="badge" id="rowCount">0 rows</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase compat SDKs (no modules needed) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-analytics-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-database-compat.js"></script>
+  <!-- Your app logic -->
+  <script src="app.js"></script>
+</body>
+</html>

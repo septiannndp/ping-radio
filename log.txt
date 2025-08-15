@@ -1,0 +1,432 @@
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/septian/Documents/magang/sec/ping/ping_checker.py': [Errno 1] Operation not permitted
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/septian/Documents/magang/sec/ping/ping_checker.py': [Errno 1] Operation not permitted
+/Library/Developer/CommandLineTools/usr/bin/python3: can't open file '/Users/septian/Documents/magang/sec/ping/ping_checker.py': [Errno 1] Operation not permitted
+Traceback (most recent call last):
+  File "/Users/septian/Projects/magang/sec/ping/ping_checker.py", line 7, in <module>
+    import firebase_admin
+ModuleNotFoundError: No module named 'firebase_admin'
+Traceback (most recent call last):
+  File "/Users/septian/Projects/magang/sec/ping/ping_checker.py", line 7, in <module>
+    import firebase_admin
+ModuleNotFoundError: No module named 'firebase_admin'
+Traceback (most recent call last):
+  File "/Users/septian/Projects/magang/sec/ping/ping_checker.py", line 53, in <module>
+    run_ping_process()
+    ~~~~~~~~~~~~~~~~^^
+  File "/Users/septian/Projects/magang/sec/ping/ping_checker.py", line 49, in run_ping_process
+    status = "UP" if check_ping(host) else "DOWN"
+                     ~~~~~~~~~~^^^^^^
+  File "/Users/septian/Projects/magang/sec/ping/ping_checker.py", line 25, in check_ping
+    subprocess.check_output(cmd, stderr=subprocess.DEVNULL)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py", line 472, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               **kwargs).stdout
+               ^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py", line 554, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py", line 1036, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py", line 1966, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'ping'
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:03.240637Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:04.506402Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:05.894729Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:07.293952Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:07.652117Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:09.178186Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:09.742565Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:10.112423Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:11.516608Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:16:11.960712Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:02.805510Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:04.207124Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:05.918050Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:07.427165Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:08.074106Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:09.602537Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:10.563254Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:11.056077Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:12.667077Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-07-31T04:18:13.216596Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:03.685114Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:06.491813Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:07.934976Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:09.371809Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:09.930819Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:11.468218Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:12.670181Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:13.463661Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:14.932069Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-01T04:18:15.915701Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:03.667143Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:04.866648Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:06.308962Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:07.730068Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:08.048987Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:09.476315Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:10.029835Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:10.450114Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:11.847366Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-05T04:18:12.371491Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:03.414981Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:05.188950Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:06.695128Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:08.136659Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:09.068083Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:11.647439Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:12.372171Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:13.489001Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:15.036594Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-06T04:18:15.967011Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:03.370055Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:04.746234Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:06.417714Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:07.832126Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:08.273386Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:09.903016Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:10.676499Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:11.100878Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:12.551419Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-07T04:18:12.964474Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:03.433356Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:04.872882Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:06.292892Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:08.011346Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:08.550481Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:10.170181Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:10.750659Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:11.208085Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:12.616423Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-08T04:18:13.215282Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:03.017405Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:04.450439Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:05.919799Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:07.302652Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:07.618752Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:08.957585Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:09.640786Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:09.983860Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:11.444771Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-09T04:18:11.837956Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:03.145288Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:04.762995Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:06.138300Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:07.522950Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:07.824107Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:09.188564Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:09.865483Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:10.198980Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:11.556830Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-10T04:18:11.948560Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:03.330677Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:04.888354Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:06.476020Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:07.963697Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:08.575754Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:10.175218Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:10.773346Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:11.336364Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:12.813709Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-11T04:18:13.773779Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:03.406540Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:04.770256Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:06.350624Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:07.793729Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:08.185968Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:09.804088Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:10.506284Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:11.497989Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:13.108429Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-12T04:18:14.051329Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:03.396154Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:04.867528Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:06.433413Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:08.213190Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:08.747869Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:10.391612Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:11.156018Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:11.828154Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:13.492602Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-13T04:18:14.126534Z, IP: 9.9.9.9, Status:  UP
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+/Users/septian/Projects/magang/sec/ping/ping_checker.py:36: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  timestamp = datetime.utcnow().isoformat() + "Z"
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:03.505420Z, IP: 192.168.45.12, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:04.768275Z, IP: 8.8.8.8, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:06.283393Z, IP: 10.0.56.78, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:07.692247Z, IP: 172.16.34.201, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:08.168231Z, IP: 1.1.1.1, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:09.783603Z, IP: 100.64.23.5, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:10.323966Z, IP: 45.33.32.156, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:10.715230Z, IP: 208.67.222.222, Status:  UP
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:12.358274Z, IP: 8.26.4.199, Status:  DOWN
+Pushed to Firebase: Time Stamp: 2025-08-14T04:18:13.016743Z, IP: 9.9.9.9, Status:  UP
